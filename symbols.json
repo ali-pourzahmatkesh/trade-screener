@@ -13,13 +13,9 @@
         "US100",
         "US500",
         "DXY",
-        "WTI",
-        "BRENT",
+        "WTIUSD",
+        "BRNUSD",
         "BTCUSD",
-        "ETHUSD",        
-        "TONUSD",
-        "DOGEUSD",
-        "LTCUSD",
-        "XRPUSD"
+        "ETHUSD"
     ]
 }
